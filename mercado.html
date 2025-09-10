@@ -1,0 +1,813 @@
+<html class="scroll-smooth" lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Designer Portfolio - arão_produções
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-white text-gray-900 min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="w-full border-b border-gray-200">
+   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a class="flex items-center space-x-3" href="#home">
+      <img src="img/ARAO.png" alt="ARAO.png" width="60" height="60">
+     <span class="text-2xl font-semibold tracking-wide select-none">
+      arão_produções
+     </span>
+    </a>
+    <nav class="hidden md:flex space-x-8 font-medium text-gray-700">
+     <a class="hover:text-gray-900 transition-colors duration-200" href="#home">
+      Início
+     </a>
+     <a class="hover:text-gray-900 transition-colors duration-200" href="#portfolio">
+      Portfólio
+     </a>
+     <a class="hover:text-gray-900 transition-colors duration-200" href="#login">
+      Área do Cliente
+     </a>
+    </nav>
+    <button aria-label="Abrir menu" class="md:hidden text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-400" id="btn-mobile-menu">
+     <i class="fas fa-bars fa-lg">
+     </i>
+    </button>
+   </div>
+   <nav class="hidden md:hidden border-t border-gray-200 bg-white" id="mobile-menu">
+    <a class="block px-6 py-3 border-b border-gray-200 text-gray-700 font-medium hover:bg-gray-50" href="#home">
+     Início
+    </a>
+    <a class="block px-6 py-3 border-b border-gray-200 text-gray-700 font-medium hover:bg-gray-50" href="#portfolio">
+     Portfólio
+    </a>
+    <a class="block px-6 py-3 text-gray-700 font-medium hover:bg-gray-50" href="#login">
+     Área do Cliente
+    </a>
+   </nav>
+  </header>
+  <main class="flex-grow max-w-7xl mx-auto px-6 py-10 w-full">
+   <!-- Home Section -->
+   <section class="flex flex-col items-center text-center max-w-3xl mx-auto mb-20" id="home">
+
+    <h1 class="text-4xl font-extrabold mb-4 tracking-tight">
+      <img src="img/ARAO.png" alt="ARAO.png" width="350" height="300">
+     arão_produções
+    </h1>
+    <p class="text-gray-700 text-lg leading-relaxed max-w-xl">
+     Designer gráfico especializado em branding, social media e impressos.
+        Transformo ideias em identidades visuais únicas e memoráveis.
+    </p>
+   </section>
+   <!-- Portfolio Section -->
+   <section class="max-w-7xl mx-auto" id="portfolio">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-8 gap-4">
+     <h2 class="text-3xl font-semibold tracking-tight">
+      Portfólio
+     </h2>
+     <div class="flex flex-col sm:flex-row sm:items-center gap-4 w-full md:w-auto">
+      <input aria-label="Buscar projetos" class="w-full md:w-64 px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-400" id="search" placeholder="Buscar projetos..." type="text"/>
+      <select aria-label="Filtrar por categoria" class="w-full md:w-48 px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-400" id="categoryFilter">
+       <option value="all">
+        Todas as categorias
+       </option>
+       <option value="logotipos">
+        Logotipos
+       </option>
+       <option value="social-media">
+        Social Media
+       </option>
+       <option value="impressos">
+        Impressos
+       </option>
+       <option value="branding">
+        Branding
+       </option>
+      </select>
+     </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsGrid">
+     <!-- Project 1 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="logotipos">
+<img src="img/frente.png" alt="frente.png" width="350" height="300">
+   Baixar PSD
+ </a>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        camisa frente psd abaixar
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Criação de camisa
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a href="img/camisa frente.psd" download="camisa-frente.psd">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+       <div class="mt-4 flex flex-wrap gap-3">
+         <a href="img/frente.png" download="frente.png">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         JPG
+        </a>
+
+
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Logotipo Empresa A" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+A+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 2 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="social-media">
+      <img alt="Imagem do projeto de post para social media B, com design colorido e moderno para redes sociais" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/fbf83954-432c-4d41-178f-6bac7b395526.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Post Social Media B
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Design de post para campanha de redes sociais.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Post Social Media B" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_B.pdf" href="https://placehold.co/600x800/pdf?text=Post+Social+Media+B+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Post Social Media B" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_B.jpg" href="https://placehold.co/600x400/png?text=Post+Social+Media+B+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Post Social Media B" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_B.psd" href="https://placehold.co/600x800/psd?text=Post+Social+Media+B+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Post Social Media B" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Post+Social+Media+B+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 3 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="impressos">
+      <img alt="Imagem do projeto de flyer impresso C, com design elegante e minimalista em tons pastéis" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/5769e98e-4fb5-414d-c2bf-9b086bfa36dc.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Flyer Impressos C
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Criação de flyer para evento corporativo.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Flyer Impressos C" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Flyer_Impressos_C.pdf" href="https://placehold.co/600x800/pdf?text=Flyer+Impressos+C+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Flyer Impressos C" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Flyer_Impressos_C.jpg" href="https://placehold.co/600x400/png?text=Flyer+Impressos+C+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Flyer Impressos C" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Flyer_Impressos_C.psd" href="https://placehold.co/600x800/psd?text=Flyer+Impressos+C+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Flyer Impressos C" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Flyer+Impressos+C+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 4 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="branding">
+      <img alt="Imagem do projeto de branding D, mostrando identidade visual com paleta de cores e tipografia" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/9a1b22c3-9475-4161-53b7-0d28e2674979.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Branding D
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Desenvolvimento completo de identidade visual para startup.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Branding D" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_D.pdf" href="https://placehold.co/600x800/pdf?text=Branding+D+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Branding D" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_D.jpg" href="https://placehold.co/600x400/png?text=Branding+D+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Branding D" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_D.psd" href="https://placehold.co/600x800/psd?text=Branding+D+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Branding D" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Branding+D+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 5 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="logotipos">
+      <img alt="Imagem do projeto de logotipo para Empresa E, com design geométrico em preto e branco" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/b78378fa-19a7-4c0e-b523-5bbfdf7c73bf.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Logotipo Empresa E
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Logotipo minimalista para empresa de consultoria.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Logotipo Empresa E" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_E.pdf" href="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+E+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Logotipo Empresa E" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_E.jpg" href="https://placehold.co/600x400/png?text=Logotipo+Empresa+E+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Logotipo Empresa E" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_E.psd" href="https://placehold.co/600x800/psd?text=Logotipo+Empresa+E+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Logotipo Empresa E" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+E+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 6 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="social-media">
+      <img alt="Imagem do projeto de post para social media F, design vibrante com elementos gráficos modernos" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/e67010c3-ea76-4572-a18b-c964b103edfd.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Post Social Media F
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Série de posts para campanha sazonal.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Post Social Media F" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_F.pdf" href="https://placehold.co/600x800/pdf?text=Post+Social+Media+F+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Post Social Media F" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_F.jpg" href="https://placehold.co/600x400/png?text=Post+Social+Media+F+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Post Social Media F" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_F.psd" href="https://placehold.co/600x800/psd?text=Post+Social+Media+F+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Post Social Media F" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Post+Social+Media+F+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 7 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="impressos">
+      <img alt="Imagem do projeto de cartão de visita G, design clean com tipografia elegante e cores neutras" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/bc544fc2-d9c6-4b6b-e238-6e1446377232.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Cartão de Visita G
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Design de cartão de visita para profissional liberal.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Cartão de Visita G" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Cartao_Visita_G.pdf" href="https://placehold.co/600x800/pdf?text=Cartao+Visita+G+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Cartão de Visita G" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Cartao_Visita_G.jpg" href="https://placehold.co/600x400/png?text=Cartao+Visita+G+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Cartão de Visita G" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Cartao_Visita_G.psd" href="https://placehold.co/600x800/psd?text=Cartao+Visita+G+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Cartão de Visita G" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Cartao+Visita+G+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 8 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="branding">
+      <img alt="Imagem do projeto de branding H, mostrando aplicação de logo em papelaria e materiais corporativos" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/b7f5bea7-6643-44b6-8754-d58bb1c6abf0.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Branding H
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Identidade visual para marca de moda sustentável.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Branding H" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_H.pdf" href="https://placehold.co/600x800/pdf?text=Branding+H+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Branding H" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_H.jpg" href="https://placehold.co/600x400/png?text=Branding+H+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Branding H" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_H.psd" href="https://placehold.co/600x800/psd?text=Branding+H+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Branding H" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Branding+H+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 9 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="logotipos">
+      <img alt="Imagem do projeto de logotipo para Empresa I, design simples com tipografia customizada em preto" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/ea9a3dc6-9981-4bb2-4efb-b3aaffc592a2.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Logotipo Empresa I
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Logotipo para startup de educação online.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Logotipo Empresa I" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_I.pdf" href="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+I+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Logotipo Empresa I" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_I.jpg" href="https://placehold.co/600x400/png?text=Logotipo+Empresa+I+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Logotipo Empresa I" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_I.psd" href="https://placehold.co/600x800/psd?text=Logotipo+Empresa+I+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Logotipo Empresa I" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+I+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 10 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="social-media">
+      <img alt="Imagem do projeto de post para social media J, design clean com cores vibrantes e tipografia moderna" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/1df9fc9b-bada-41d2-2817-5e523bb8ce19.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Post Social Media J
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Post para lançamento de produto em redes sociais.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Post Social Media J" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_J.pdf" href="https://placehold.co/600x800/pdf?text=Post+Social+Media+J+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Post Social Media J" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_J.jpg" href="https://placehold.co/600x400/png?text=Post+Social+Media+J+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Post Social Media J" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_J.psd" href="https://placehold.co/600x800/psd?text=Post+Social+Media+J+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Post Social Media J" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Post+Social+Media+J+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 11 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="impressos">
+      <img alt="Imagem do projeto de brochura K, design sofisticado com uso de imagens e tipografia elegante" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/2ad39796-ea6a-47f9-429a-2be8ff27475e.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Brochura K
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Brochura institucional para empresa de serviços.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Brochura K" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Brochura_K.pdf" href="https://placehold.co/600x800/pdf?text=Brochura+K+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Brochura K" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Brochura_K.jpg" href="https://placehold.co/600x400/png?text=Brochura+K+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Brochura K" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Brochura_K.psd" href="https://placehold.co/600x800/psd?text=Brochura+K+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Brochura K" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Brochura+K+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 12 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="branding">
+      <img alt="Imagem do projeto de branding L, mostrando aplicação de identidade visual em embalagens e etiquetas" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/1cd6058a-deec-43c4-42df-e36d57774592.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Branding L
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Identidade visual para marca de alimentos orgânicos.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Branding L" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_L.pdf" href="https://placehold.co/600x800/pdf?text=Branding+L+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Branding L" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_L.jpg" href="https://placehold.co/600x400/png?text=Branding+L+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Branding L" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Branding_L.psd" href="https://placehold.co/600x800/psd?text=Branding+L+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Branding L" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Branding+L+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 13 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="logotipos">
+      <img alt="Imagem do projeto de logotipo para Empresa M, design moderno com formas geométricas e cores vibrantes" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/a91abbe3-dc56-4ac5-9939-f2edbaaf9324.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Logotipo Empresa M
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Logotipo para empresa de marketing digital.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Logotipo Empresa M" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_M.pdf" href="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+M+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Logotipo Empresa M" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_M.jpg" href="https://placehold.co/600x400/png?text=Logotipo+Empresa+M+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Logotipo Empresa M" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Logotipo_Empresa_M.psd" href="https://placehold.co/600x800/psd?text=Logotipo+Empresa+M+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Logotipo Empresa M" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Logotipo+Empresa+M+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 14 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="social-media">
+      <img alt="Imagem do projeto de post para social media N, design criativo com ilustrações e cores vivas" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/927068bc-4b6d-4431-40de-2664a9c694e5.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Post Social Media N
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Post para campanha promocional em redes sociais.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Post Social Media N" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_N.pdf" href="https://placehold.co/600x800/pdf?text=Post+Social+Media+N+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Post Social Media N" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_N.jpg" href="https://placehold.co/600x400/png?text=Post+Social+Media+N+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Post Social Media N" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Post_Social_Media_N.psd" href="https://placehold.co/600x800/psd?text=Post+Social+Media+N+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Post Social Media N" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Post+Social+Media+N+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Project 15 -->
+     <article class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col" data-category="impressos">
+      <img alt="Imagem do projeto de folder O, design clean com uso de imagens e tipografia moderna" class="w-full h-48 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/c48d9241-8e96-45e4-b411-d21e0478a1aa.jpg" width="600"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-xl font-semibold mb-2">
+        Folder O
+       </h3>
+       <p class="text-gray-600 flex-grow">
+        Folder institucional para empresa de arquitetura.
+       </p>
+       <div class="mt-4 flex flex-wrap gap-3">
+        <a aria-label="Download do arquivo PDF do projeto Folder O" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Folder_O.pdf" href="https://placehold.co/600x800/pdf?text=Folder+O+PDF" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-pdf text-red-600">
+         </i>
+         PDF
+        </a>
+        <a aria-label="Download do arquivo JPG do projeto Folder O" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Folder_O.jpg" href="https://placehold.co/600x400/png?text=Folder+O+JPG" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-image text-yellow-600">
+         </i>
+         JPG
+        </a>
+        <a aria-label="Download do arquivo PSD do projeto Folder O" class="flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition" download="Folder_O.psd" href="https://placehold.co/600x800/psd?text=Folder+O+PSD" rel="noopener noreferrer" target="_blank">
+         <i class="fas fa-file-code text-blue-600">
+         </i>
+         PSD
+        </a>
+        <button aria-label="Copiar link direto para download do projeto Folder O" class="ml-auto text-gray-500 hover:text-gray-700" data-link="https://placehold.co/600x800/pdf?text=Folder+O+PDF">
+         <i class="fas fa-link">
+         </i>
+        </button>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Client Area Section -->
+   <section class="max-w-md mx-auto mt-20 p-8 border border-gray-200 rounded-lg shadow-sm" id="login">
+    <h2 class="text-2xl font-semibold mb-6 text-center">
+     Área do Cliente
+    </h2>
+    <form autocomplete="off" class="flex flex-col gap-5" id="loginForm" novalidate="">
+     <label class="text-gray-700 font-medium" for="username">
+      Usuário
+     </label>
+     <input aria-describedby="usernameHelp" autocomplete="username" class="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-400" id="username" name="username" required="" type="text"/>
+     <label class="text-gray-700 font-medium" for="password">
+      Senha
+     </label>
+     <input autocomplete="current-password" class="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-400" id="password" name="password" required="" type="password"/>
+     <button class="mt-4 bg-gray-900 text-white py-2 rounded-md font-semibold hover:bg-gray-800 transition" type="submit">
+      Entrar
+     </button>
+     <p aria-live="assertive" class="text-red-600 text-sm mt-2 hidden" id="loginError" role="alert">
+      Usuário ou senha incorretos.
+     </p>
+    </form>
+    <div aria-live="polite" class="hidden mt-8 border-t border-gray-200 pt-6" id="clientArea">
+     <h3 class="text-xl font-semibold mb-4 text-center">
+      Seus Projetos
+     </h3>
+     <ul class="space-y-6 max-h-96 overflow-y-auto" id="clientProjects">
+      <!-- Client projects will be injected here -->
+     </ul>
+     <button class="mt-6 w-full bg-gray-900 text-white py-2 rounded-md font-semibold hover:bg-gray-800 transition" id="logoutBtn">
+      Sair
+     </button>
+    </div>
+   </section>
+  </main>
+  <footer class="w-full border-t border-gray-200 py-6 mt-20 text-center text-gray-600 text-sm select-none">
+   © 2024 João Silva - Todos os direitos reservados
+  </footer>
+  <script>
+   // Mobile menu toggle
+    const btnMobileMenu = document.getElementById('btn-mobile-menu');
+    const mobileMenu = document.getElementById('mobile-menu');
+    btnMobileMenu.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Projects data for client area (simulate client projects)
+    const clients = {
+      cliente1: {
+        password: 'senha123',
+        projects: [
+          {
+            title: 'Logotipo Empresa A',
+            files: {
+              pdf: 'https://placehold.co/600x800/pdf?text=Logotipo+Empresa+A+PDF',
+              jpg: 'https://placehold.co/600x400/png?text=Logotipo+Empresa+A+JPG',
+              psd: 'https://placehold.co/600x800/psd?text=Logotipo+Empresa+A+PSD',
+            },
+          },
+          {
+            title: 'Post Social Media B',
+            files: {
+              pdf: 'https://placehold.co/600x800/pdf?text=Post+Social+Media+B+PDF',
+              jpg: 'https://placehold.co/600x400/png?text=Post+Social+Media+B+JPG',
+              psd: 'https://placehold.co/600x800/psd?text=Post+Social+Media+B+PSD',
+            },
+          },
+        ],
+      },
+      cliente2: {
+        password: 'senha456',
+        projects: [
+          {
+            title: 'Flyer Impressos C',
+            files: {
+              pdf: 'https://placehold.co/600x800/pdf?text=Flyer+Impressos+C+PDF',
+              jpg: 'https://placehold.co/600x400/png?text=Flyer+Impressos+C+JPG',
+              psd: 'https://placehold.co/600x800/psd?text=Flyer+Impressos+C+PSD',
+            },
+          },
+          {
+            title: 'Branding D',
+            files: {
+              pdf: 'https://placehold.co/600x800/pdf?text=Branding+D+PDF',
+              jpg: 'https://placehold.co/600x400/png?text=Branding+D+JPG',
+              psd: 'https://placehold.co/600x800/psd?text=Branding+D+PSD',
+            },
+          },
+        ],
+      },
+    };
+
+    const loginForm = document.getElementById('loginForm');
+    const loginError = document.getElementById('loginError');
+    const clientArea = document.getElementById('clientArea');
+    const clientProjects = document.getElementById('clientProjects');
+    const logoutBtn = document.getElementById('logoutBtn');
+
+    function clearClientArea() {
+      clientProjects.innerHTML = '';
+      clientArea.classList.add('hidden');
+      loginForm.classList.remove('hidden');
+      loginError.classList.add('hidden');
+      loginForm.reset();
+    }
+
+    function createProjectListItem(project) {
+      const li = document.createElement('li');
+      li.className = 'border border-gray-200 rounded-md p-4 flex flex-col gap-3';
+
+      const title = document.createElement('h4');
+      title.className = 'font-semibold text-lg';
+      title.textContent = project.title;
+      li.appendChild(title);
+
+      const filesDiv = document.createElement('div');
+      filesDiv.className = 'flex flex-wrap gap-3';
+
+      const createFileLink = (type, url) => {
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `${project.title.replace(/\s+/g, '_')}.${type}`;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className =
+          'flex items-center gap-2 px-3 py-2 bg-gray-100 hover:bg-gray-200 rounded-md text-gray-800 text-sm font-medium transition';
+        a.setAttribute('aria-label', `Download do arquivo ${type.toUpperCase()} do projeto ${project.title}`);
+
+        const icon = document.createElement('i');
+        if (type === 'pdf') icon.className = 'fas fa-file-pdf text-red-600';
+        else if (type === 'jpg') icon.className = 'fas fa-file-image text-yellow-600';
+        else if (type === 'psd') icon.className = 'fas fa-file-code text-blue-600';
+        a.appendChild(icon);
+
+        const span = document.createElement('span');
+        span.textContent = type.toUpperCase();
+        a.appendChild(span);
+
+        return a;
+      };
+
+      filesDiv.appendChild(createFileLink('pdf', project.files.pdf));
+      filesDiv.appendChild(createFileLink('jpg', project.files.jpg));
+      filesDiv.appendChild(createFileLink('psd', project.files.psd));
+
+      li.appendChild(filesDiv);
+
+      return li;
+    }
+
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      loginError.classList.add('hidden');
+      const username = loginForm.username.value.trim().toLowerCase();
+      const password = loginForm.password.value;
+
+      if (clients[username] && clients[username].password === password) {
+        // Login success
+        loginForm.classList.add('hidden');
+        clientArea.classList.remove('hidden');
+        clientProjects.innerHTML = '';
+        clients[username].projects.forEach((project) => {
+          clientProjects.appendChild(createProjectListItem(project));
+        });
+      } else {
+        loginError.classList.remove('hidden');
+      }
+    });
+
+    logoutBtn.addEventListener('click', () => {
+      clearClientArea();
+    });
+
+    // Portfolio filtering and search
+    const searchInput = document.getElementById('search');
+    const categoryFilter = document.getElementById('categoryFilter');
+    const projectsGrid = document.getElementById('projectsGrid');
+
+    function filterProjects() {
+      const searchTerm = searchInput.value.toLowerCase();
+      const category = categoryFilter.value;
+
+      const projects = projectsGrid.querySelectorAll('article');
+
+      projects.forEach((project) => {
+        const title = project.querySelector('h3').textContent.toLowerCase();
+        const categoryProject = project.getAttribute('data-category');
+
+        const matchesSearch = title.includes(searchTerm);
+        const matchesCategory = category === 'all' || category === categoryProject;
+
+        if (matchesSearch && matchesCategory) {
+          project.classList.remove('hidden');
+        } else {
+          project.classList.add('hidden');
+        }
+      });
+    }
+
+    searchInput.addEventListener('input', filterProjects);
+    categoryFilter.addEventListener('change', filterProjects);
+
+    // Copy direct download link to clipboard
+    projectsGrid.addEventListener('click', (e) => {
+      if (e.target.closest('button')) {
+        const btn = e.target.closest('button');
+        const link = btn.getAttribute('data-link');
+        if (link) {
+          navigator.clipboard.writeText(link).then(() => {
+            btn.innerHTML = '<i class="fas fa-check text-green-600"></i>';
+            setTimeout(() => {
+              btn.innerHTML = '<i class="fas fa-link"></i>';
+            }, 1500);
+          });
+        }
+      }
+    });
+  </script>
+ </body>
+</html>
